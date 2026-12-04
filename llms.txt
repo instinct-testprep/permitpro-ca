@@ -1,0 +1,9 @@
+# PermitPro CA
+> Independent study app for the California DMV driver knowledge test. Not affiliated with the California DMV.
+
+## App
+- [PermitPro CA on the App Store](https://apps.apple.com/us/app/permitpro-ca-dmv-permit-test/id6835669494): 326 practice questions with explanations, offline, nine languages, free sample of 11 questions, one-time purchase.
+
+## Guides
+- [How to get a California instruction permit](https://instinct-testprep.github.io/permitpro-ca/california-instruction-permit-how-to-apply.html)
+- [California DMV knowledge test: attempts, retakes and rules](https://instinct-testprep.github.io/permitpro-ca/california-dmv-knowledge-test-what-to-expect.html)

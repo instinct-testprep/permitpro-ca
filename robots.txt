@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://instinct-testprep.github.io/permitpro-ca/sitemap.xml
