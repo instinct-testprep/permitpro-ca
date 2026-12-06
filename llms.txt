@@ -6,4 +6,5 @@
 
 ## Guides
 - [How to get a California instruction permit](https://instinct-testprep.github.io/permitpro-ca/california-instruction-permit-how-to-apply.html)
+- [California Right-of-Way Rules: Intersections, Pedestrians and Hills](https://instinct-testprep.github.io/permitpro-ca/california-right-of-way-rules-intersections-pedestrians.html)
 - [California DMV knowledge test: attempts, retakes and rules](https://instinct-testprep.github.io/permitpro-ca/california-dmv-knowledge-test-what-to-expect.html)
